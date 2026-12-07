@@ -1,0 +1,15 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import TypedDict
+
+from ..core import SdkBaseModel
+
+
+class ResetEnabledControlOutput(SdkBaseModel):
+    operation_identifier: str = Field(alias="operationIdentifier")
+    """The operation identifier for this ResetEnabledControl operation."""
+
+
+class ResetEnabledControlOutputDict(TypedDict):
+    operation_identifier: str
